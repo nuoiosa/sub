@@ -1,1 +1,1 @@
-vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@185.86.145.118:443?encryption=none&security=tls&sni=dearsail.com&type=xhttp&path=%2Fapi%2Fv1%2Fupload&host=dearsail.com&mode=auto&fp=edge#000%2F2d%2C%201716%20%7C%E2%9A%A1%20%F0%9F%87%A7%F0%9F%87%AC%20Bulgaria%20%7C%20%F0%9F%8C%90%20%7C%20%5B%2ACIDR%5D%20VK
+vless://fcba1a88-fb48-4a23-83db-6885f1cd024d@179.236.128.135:8443?security=tls&sni=cli3032.gb2-dkads.wcloud.su&alpn=h2&fp=firefox&type=grpc&serviceName=grpc#001%2F0m%2C%200426%20%7C%E2%9A%A1%20%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Orem%20%7C%20%5BBL%5D
