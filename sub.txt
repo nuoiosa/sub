@@ -1,1 +1,1 @@
-vless://fcba1a88-fb48-4a23-83db-6885f1cd024d@179.236.128.135:8443?security=tls&sni=cli3032.gb2-dkads.wcloud.su&alpn=h2&fp=firefox&type=grpc&serviceName=grpc#002%2F15m%2C%200457%20%7C%E2%9A%A1%20%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Orem%20%7C%20%5BBL%5D
+vless://fcba1a88-fb48-4a23-83db-6885f1cd024d@179.236.128.135:8443?security=tls&sni=cli3032.gb2-dkads.wcloud.su&alpn=h2&fp=firefox&type=grpc&serviceName=grpc#003%2F0m%2C%200450%2C%2032%2C%20%2B%2C%20%F0%9F%87%AC%F0%9F%87%A7%20%7C%E2%9A%A1%20%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Orem%20%7C%20%5BBL%5D
